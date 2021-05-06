@@ -7,3 +7,5 @@ Here is my documentation.
 --- | --- | 
 
 ![This is a picture of Venice.](https://github.com/mayeezhu/user-assistance-mayee/blob/main/1759013-bigthumbnail.jpg)
+
+[Questions? Email me.](mailto:mayeezhu@gmail.com)
